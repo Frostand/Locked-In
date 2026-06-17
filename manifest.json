@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Locked In",
+  "version": "1.0.0",
+  "description": "Block distracting websites by automatically closing tabs that open banned domains or subdomains.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Locked In",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html"
+}

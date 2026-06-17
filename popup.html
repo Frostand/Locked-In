@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locked In</title>
+    <link rel="stylesheet" href="ui.css">
+  </head>
+  <body class="popup-shell">
+    <main class="panel">
+      <section class="hero">
+        <p class="eyebrow">Focus mode</p>
+        <h1>Locked In</h1>
+        <p class="hero-copy">Distracting sites close themselves the moment they open.</p>
+      </section>
+
+      <section class="card toggle-card">
+        <div class="toggle-copy">
+          <label class="field-label" for="blocking-toggle">Blocking</label>
+          <p class="toggle-description">Turn the blocker on when it’s time to work, or pause it temporarily.</p>
+        </div>
+        <label class="switch" aria-label="Toggle blocking on or off">
+          <input id="blocking-toggle" type="checkbox" checked>
+          <span class="switch-track" aria-hidden="true">
+            <span class="switch-thumb"></span>
+          </span>
+        </label>
+      </section>
+
+      <section class="card">
+        <label class="field-label" for="domain-input">Add a blocked website</label>
+        <div class="input-row">
+          <input id="domain-input" type="text" placeholder="instagram.com" autocomplete="off">
+          <button id="add-domain" class="primary-button" type="button">Block</button>
+        </div>
+        <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="card">
+        <div class="section-header">
+          <h2>Blocked now</h2>
+          <button id="add-current-site" class="ghost-button" type="button">Use current tab</button>
+        </div>
+        <ul id="domain-list" class="domain-list"></ul>
+      </section>
+
+      <button id="open-options" class="secondary-button" type="button">Manage full list</button>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
